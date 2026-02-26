@@ -1,0 +1,42 @@
+[
+    {
+        "id": "FT-A80276A1",
+        "feedback_id": "a80276a1",
+        "employee_id": "ANONYMOUS",
+        "message": "internet issue",
+        "status": "OPEN",
+        "created_at": "2026-01-30 18:57:09.489706"
+    },
+    {
+        "id": "FT-12A225AF",
+        "feedback_id": "12a225af",
+        "employee_id": "ANONYMOUS",
+        "message": "internet issue",
+        "status": "OPEN",
+        "created_at": "2026-01-31 10:48:24.681608"
+    },
+    {
+        "id": "FT-F85E25B5",
+        "feedback_id": "f85e25b5",
+        "employee_id": "EMP-001",
+        "message": "Submit feedback to HR",
+        "status": "OPEN",
+        "created_at": "2026-02-02 17:45:13.097121"
+    },
+    {
+        "id": "FT-D2120156",
+        "feedback_id": "d2120156",
+        "employee_id": "EMP-001",
+        "message": "Submit feedback to HR",
+        "status": "OPEN",
+        "created_at": "2026-02-02 17:45:24.633837"
+    },
+    {
+        "id": "FT-97E36599",
+        "feedback_id": "97e36599",
+        "employee_id": "ANONYMOUS",
+        "message": "food",
+        "status": "OPEN",
+        "created_at": "2026-02-02 18:34:02.202679"
+    }
+]
